@@ -33,7 +33,7 @@ blueprint:
     Support\nGo to https://github.com/SgtBatten/HA_blueprints to report bugs, request
     new features, or get support with your configuration.\n"
   domain: automation
-  source_url: https://github.com/SgtBatten/HA_blueprints/blob/main/Frigate_Camera_Notifications/Stable.yaml
+  source_url: https://github.com/iotghugari-bit/frigate_blueprint/blob/main/frigate_notifications_multi_mobile_tvoverlay.yaml
 
   # ===========================================================================
   #  INPUTS - everything the user can configure in the blueprint UI
